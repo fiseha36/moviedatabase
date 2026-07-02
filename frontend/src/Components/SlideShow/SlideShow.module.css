@@ -1,0 +1,50 @@
+.wrapper {
+  margin-bottom: 40px;
+}
+
+.title {
+  color: white;
+
+  margin-bottom: 12px;
+
+  padding-left: 50px;
+}
+
+/* row wrapper */
+.row {
+  position: relative;
+}
+
+/* swiper */
+.row :global(.swiper) {
+  padding: 0 50px;
+
+  overflow: visible;
+}
+
+/* slide */
+.row :global(.swiper-slide) {
+  overflow: visible;
+}
+
+/* arrows */
+.row :global(.swiper-button-prev),
+.row :global(.swiper-button-next) {
+  color: white;
+
+  opacity: 0;
+
+  transition: 0.3s ease;
+}
+
+/* show arrows on hover */
+.row:hover :global(.swiper-button-prev),
+.row:hover :global(.swiper-button-next) {
+  opacity: 1;
+}
+
+/* arrow size */
+.row :global(.swiper-button-prev::after),
+.row :global(.swiper-button-next::after) {
+  font-size: 20px;
+}

@@ -1,0 +1,79 @@
+.footer_container {
+    background-color: #111; /* Dark background per your design */
+    color: #808080; /* Soft grey text */
+    padding: 70px 0 30px 0;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    display: flex;
+    justify-content: center;
+  }
+  
+  .footer_inner {
+    max-width: 1000px;
+    width: 90%;
+  }
+  
+  .social_icons {
+    display: flex;
+    gap: 25px;
+    margin-bottom: 25px;
+  }
+  
+  .social_icons a {
+    color: white;
+    font-size: 1.5rem;
+    text-decoration: none;
+    transition: opacity 0.2s;
+  }
+  
+  .social_icons a:hover {
+    opacity: 0.8;
+  }
+  
+  .footer_links {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr); /* 4-column layout */
+    gap: 15px;
+    margin-bottom: 30px;
+  }
+  
+  .footer_links ul {
+    list-style: none;
+    padding: 0;
+  }
+  
+  .footer_links li {
+    font-size: 0.85rem;
+    margin-bottom: 12px;
+    cursor: pointer;
+  }
+  
+  .footer_links li:hover {
+    text-decoration: underline;
+  }
+  
+  .footer_copy {
+    font-size: 0.75rem;
+    margin-top: 20px;
+  }
+  
+  /* Responsiveness for tablets and mobile */
+  @media (max-width: 768px) {
+    .footer_links {
+      grid-template-columns: repeat(2, 1fr); /* Collapses to 2 columns */
+    }
+  }
+  
+  @media (max-width: 480px) {
+    .footer_links {
+      grid-template-columns: 1fr; /* Single column for small phones */
+      text-align: center;
+    }
+  
+    .social_icons {
+      justify-content: center;
+    }
+  
+    .footer_copy {
+      text-align: center;
+    }
+  }

@@ -1,0 +1,176 @@
+.header {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  z-index: 9999;
+
+  padding: 15px 0;
+
+  background-color: rgba(0, 0, 0, 0.4);
+  backdrop-filter: blur(6px);
+}
+
+.scrolled {
+  background-color: rgba(0, 0, 0, 0.9);
+}
+
+.container {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+
+  padding: 0 40px;
+}
+
+.logo {
+  width: 100px;
+}
+
+.nav {
+  display: flex;
+  gap: 18px;
+  flex: 1;
+  margin-left: 30px;
+}
+
+.navLink {
+  color: white;
+  text-decoration: none;
+  font-size: 14px;
+}
+
+.navLink:hover {
+  color: #b3b3b3;
+}
+
+.rightSection {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+}
+
+/* The button container */
+.iconButton {
+  background: transparent;
+  border: none;
+  color: white;
+  cursor: pointer;
+  position: relative; /* This is the most important line */
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 5px;
+}
+
+/* The red circle badge */
+.notificationiconBudge {
+  position: absolute;
+  /* Push it to the top right corner of the bell */
+  top: -2px;
+  right: -2px;
+  
+  background-color: #e50914; /* Netflix Red */
+  color: white;
+  
+  /* Make it a circle */
+  width: 15px;
+  height: 15px;
+  border-radius: 50%;
+  
+  /* Center the number '4' inside the circle */
+  font-size: 10px;
+  font-weight: bold;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  
+  /* Add a tiny dark border so it looks sharp against the icon */
+  border: 1px solid #141414;
+}
+
+
+.rightSection {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+}
+
+.searchContainer {
+  display: flex;
+  align-items: center;
+  /* This ensures elements inside grow from right to left */
+  flex-direction: row-reverse; 
+  border: 1px solid transparent;
+  transition: all 0.3s;
+  padding: 5px;
+}
+
+/* Add a border when the search is active to match Netflix */
+.searchContainer.active {
+  border: 1px solid white;
+  background-color: rgba(0, 0, 0, 0.75);
+}
+
+.searchInput {
+  background: transparent;
+  border: none;
+  color: white;
+  outline: none;
+  width: 0;
+  transition: width 0.4s ease;
+  padding: 0;
+  font-size: 14px;
+}
+
+/* When the search is open, give the input width */
+.searchInput.open {
+  width: 200px; /* Adjust width as needed */
+  padding: 0 10px;
+  margin-right: 5px; /* Adds space between text and search icon */
+}
+
+.iconButton {
+  background: transparent;
+  border: none;
+  color: white;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  position: relative; /* Keeps your red badge pinned! */
+}
+
+.profileContainer {
+  position: relative;
+}
+
+.profileButton {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+  background: none;
+  border: none;
+  color: white;
+  cursor: pointer;
+}
+
+.profileMenu {
+  position: absolute;
+  top: 40px;
+  right: 0;
+
+  background: black;
+  padding: 10px;
+  border-radius: 4px;
+}
+
+.profileMenuItem {
+  display: block;
+  padding: 5px;
+  color: white;
+  text-decoration: none;
+}
+
+.divider {
+  border: 1px solid #333;
+}
